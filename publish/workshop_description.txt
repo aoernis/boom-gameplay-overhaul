@@ -1,0 +1,42 @@
+[h1]BOOM - Gameplay Overhaul[/h1]
+
+[i]The dam has broken. Something else came through.[/i]
+
+BOOM is an ambitious reimagining of the Timberborn experience, built around one question: what if every decision truly mattered? Every system has been reconsidered, every mechanic refined, always with the deepest respect for the spirit of the original game.
+
+[h2]Key features[/h2]
+[list]
+[*][b]Reworked water management.[/b] Droughts and badtides will never threaten your settlement again.
+[*][b]A bold new approach to population control.[/b] More direct. More personal.
+[*][b]Streamlined logistics.[/b] You carry everything yourself.
+[*][b]Deep vertical architecture.[/b] Stairs, lifts and doors, all fully operational.
+[*][b]Outstanding late-game performance.[/b] Your 500-beaver colony will no longer slow anything down.
+[*][b]Seamless integration.[/b] Simply start or load a settlement. No configuration needed.
+[/list]
+
+A new standard for Timberborn modding.
+
+[hr][/hr]
+
+[h1]OK, now the truth[/h1]
+
+[b]This mod replaces Timberborn with a 1993-style shooter.[/b] While it is enabled, starting or loading a settlement launches Freedoom instead. That is all it does. Your saves are not touched: disable the mod and restart the game to get Timberborn back.
+
+It was made by an AI, with no effort on my part, and it is a showcase of everything you should not do when making a mod:
+
+[list]
+[*][b]No original creation.[/b] The engine and the game are other people's work.
+[*][b]No respect for the source material.[/b] There is not one beaver in it.
+[*][b]No in-game screenshots.[/b] You would have noticed.
+[*][b]A misleading description.[/b] You just read it.
+[*][b]An AI-generated thumbnail.[/b] And a really bad one. It features a beaver. See above.
+[/list]
+
+[h2]The people who did the actual work[/h2]
+[list]
+[*][b]Engine:[/b] [url=https://github.com/sinshu/managed-doom]managed-doom[/url] by Nobuaki Tanaka (GPL), based on the source code released by id Software
+[*][b]Game content:[/b] [url=https://freedoom.github.io/]Freedoom[/url] and its contributors (BSD)
+[*][b]Source code of this mod:[/b] [url=https://github.com/aoernis/boom-gameplay-overhaul]GitHub[/url] (GPL)
+[/list]
+
+Requires Harmony. Not affiliated with or endorsed by Mechanistry, id Software, Bethesda or the Freedoom project.
