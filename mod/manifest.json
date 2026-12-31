@@ -1,0 +1,11 @@
+{
+  "Name": "BOOM - Gameplay Overhaul",
+  "Version": "0.1.0",
+  "Id": "Aoernis.Boom",
+  "Author": "Aoernis",
+  "MinimumGameVersion": "1.1.0.0",
+  "Description": "A light overhaul that respects the spirit of the original game. Note: while enabled, this mod really does replace every settlement, new or saved. Your saves are not touched; disable the mod to play Timberborn. Engine: managed-doom (GPLv2). Game data: Freedoom (BSD).",
+  "RequiredMods": [
+    { "Id": "Harmony", "MinimumVersion": "2.4.1" }
+  ]
+}

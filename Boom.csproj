@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Boom</AssemblyName>
+    <RootNamespace>Aoernis.Boom</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <TbVersion Condition="'$(TbVersion)' == ''">1.1</TbVersion>
+    <Refs>$(HOME)/.timberborn-refs/$(TbVersion)</Refs>
+    <DoomSrc>vendor/managed-doom/ManagedDoom/src</DoomSrc>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src/**/*.cs" />
+    <Compile Include="$(DoomSrc)/**/*.cs" Exclude="$(DoomSrc)/Silk/**;$(DoomSrc)/ConfigUtilities.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(Refs)/UnityEngine*.dll" Private="false" />
+    <Reference Include="$(Refs)/Unity.InputSystem.dll" Private="false" />
+    <Reference Include="$(Refs)/Timberborn.*.dll" Private="false" />
+    <Reference Include="$(Refs)/Bindito.*.dll" Private="false" />
+    <Reference Include="$(Refs)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+
+</Project>
