@@ -20,16 +20,15 @@ A new standard for Timberborn modding.
 
 [h1]OK, now the truth[/h1]
 
-[b]This mod replaces Timberborn with a 1993-style shooter.[/b] While it is enabled, starting or loading a settlement launches Freedoom instead. That is all it does. Your saves are not touched: disable the mod and restart the game to get Timberborn back.
+[b]This mod replaces Timberborn with a 1993-style shooter.[/b] Disable the mod and restart the game to get Timberborn back.
 
-It was made by an AI, with no effort on my part, and it is a showcase of everything you should not do when making a mod:
+It was made by an AI in ten minutes, with no effort on my part, and it is a showcase of everything you should not do when making a mod:
 
 [list]
 [*][b]No original creation.[/b] The engine and the game are other people's work.
 [*][b]No respect for the source material.[/b] There is not one beaver in it.
-[*][b]No in-game screenshots.[/b] You would have noticed.
+[*][b]No in-game screenshots.[/b] An AI-generated thumbnail
 [*][b]A misleading description.[/b] You just read it.
-[*][b]An AI-generated thumbnail.[/b] And a really bad one. It features a beaver. See above.
 [/list]
 
 [h2]The people who did the actual work[/h2]
