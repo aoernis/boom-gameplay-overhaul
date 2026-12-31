@@ -9,6 +9,10 @@ namespace Aoernis.Boom
 {
     internal sealed class UnityVideo : IVideo, IDisposable
     {
+        // Any larger and the engine hides the status bar (health, ammo). The keys that enlarge the
+        // view are easy to hit by accident and the size is saved, so the HUD would stay lost.
+        private const int LargestSizeWithStatusBar = 7;
+
         private readonly Renderer _renderer;
         private readonly byte[] _columns;
 
@@ -16,6 +20,7 @@ namespace Aoernis.Boom
 
         public UnityVideo(Config config, GameContent content)
         {
+            config.video_gamescreensize = Math.Min(config.video_gamescreensize, LargestSizeWithStatusBar);
             _renderer = new Renderer(config, content);
             _columns = new byte[4 * _renderer.Width * _renderer.Height];
             Texture = new Texture2D(_renderer.Width, _renderer.Height, TextureFormat.RGBA32, false)
@@ -55,7 +60,7 @@ namespace Aoernis.Boom
 
         public int WipeBandCount => _renderer.WipeBandCount;
         public int WipeHeight => _renderer.WipeHeight;
-        public int MaxWindowSize => _renderer.MaxWindowSize;
+        public int MaxWindowSize => LargestSizeWithStatusBar;
         public int WindowSize { get => _renderer.WindowSize; set => _renderer.WindowSize = value; }
         public bool DisplayMessage { get => _renderer.DisplayMessage; set => _renderer.DisplayMessage = value; }
         public int MaxGammaCorrectionLevel => _renderer.MaxGammaCorrectionLevel;
